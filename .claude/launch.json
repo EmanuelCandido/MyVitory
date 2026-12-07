@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "painel-emulador",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--mode", "emulator", "--port", "5173", "--strictPort"],
+      "cwd": "web",
+      "port": 5173
+    }
+  ]
+}
